@@ -36,6 +36,22 @@ It is designed to streamline the scheduling, execution, and documentation of per
   - Automatic email notifications about upcoming inspections.
   - Supports multiple recipients for machine-specific alerts.
 
+## Screenshots
+
+All data in the screenshots is made up.
+
+### Inspection form
+
+Inspection interval, next date and the e-mail reminder.
+
+![Inspection form](Screenshots/inspection-form.png)
+
+### Inspection history
+
+Past inspections with their archived protocols.
+
+![Inspection history](Screenshots/inspection-history.png)
+
 ## Technologies Used
 
 - **.NET Framework** - Core implementation
